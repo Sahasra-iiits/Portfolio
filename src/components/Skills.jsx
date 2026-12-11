@@ -89,12 +89,15 @@ function Skills() {
     show: { opacity: 1, y: [-10, 0] },
   };
   return (
-    <div id="skills" className="flex flex-col w-full px-5 md:px-20 xl:px-35">
-      <div className="my-10">
-        <h1 className="md:text-4xl text-2xl my-3">
+    <div
+      id="skills"
+      className="flex flex-col w-full px-5 md:px-20 xl:px-35 py-12 md:py-16"
+    >
+      <div className="mb-8 md:mb-10">
+        <h1 className="md:text-4xl text-2xl mb-2">
           <b>My Tech Stack</b>
         </h1>
-        <p className="text-[15px] text-neutral-500">
+        <p className="text-sm md:text-base text-neutral-500">
           The tools and technologies I enjoy building with.
         </p>
       </div>
@@ -102,6 +105,7 @@ function Skills() {
         variants={pVar}
         initial="hidden"
         whileInView="show"
+        viewport={{ once: true, amount: 0.2 }}
         transition={{
           delay: 0.2,
           delayChildren: stagger(0.05, {
@@ -124,10 +128,11 @@ function Skills() {
               onMouseLeave={() => setHovered(-1)}
             >
               <Icon
+                style={{ color: hovered == idx ? y.color : undefined }}
                 className={
                   hovered == idx
-                    ? "h-20 w-20 mx-4 absolute opacity-8"
-                    : "h-20 w-20 mx-4 absolute"
+                    ? "h-20 w-20 mx-4 absolute opacity-15 transition-all"
+                    : "h-20 w-20 mx-4 absolute transition-all"
                 }
               />
               {hovered == idx && (

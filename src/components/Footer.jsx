@@ -3,7 +3,7 @@ import { motion } from "motion/react";
 
 function Footer() {
   return (
-    <div className="w-full h-[7vh] bg-neutral-800 flex flex-row items-center justify-between p-4 px-30 ">
+    <div className="w-full h-[7vh] bg-neutral-800 flex flex-row items-center justify-between py-4 px-5 md:px-20 xl:px-35">
       <div className="text-neutral-100 md:text-sm text-xs flex gap-1">
         <p>Developed by</p>
         <motion.p
@@ -13,18 +13,22 @@ function Footer() {
           Sahasra Gubba
         </motion.p>
       </div>
-      <div className="text-neutral-100 md:flex-row gap-4 md:flex hidden">
+      <div className="text-neutral-100 flex flex-row gap-4">
         <a
-          className="md:text-sm text-xs"
+          className="md:text-sm text-xs hover:text-[#73d6ff] transition-colors"
           href="https://github.com/Sahasra-iiits"
+          target="_blank"
+          rel="noreferrer"
         >
           GitHub
         </a>
         <a
-          className="md:text-sm text-xs"
+          className="md:text-sm text-xs hover:text-[#73d6ff] transition-colors"
           href="https://www.linkedin.com/in/sahasra-gubba-167440323/"
+          target="_blank"
+          rel="noreferrer"
         >
-          Linkedin
+          LinkedIn
         </a>
       </div>
     </div>

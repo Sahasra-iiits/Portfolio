@@ -73,20 +73,25 @@ function Contact() {
     },
   };
   return (
-    <div id="contact" className="px-5 md:px-15 xl:px-35 w-full h-content">
+    <div
+      id="contact"
+      className="px-5 md:px-20 xl:px-35 py-12 md:py-16 w-full h-content"
+    >
       <motion.h1
         initial={{ x: -50 }}
         whileInView={{ x: 0 }}
+        viewport={{ once: true, amount: 0.2 }}
         transition={{ delay: 0.2 }}
-        className="md:text-4xl text-2xl mb-3"
+        className="md:text-4xl text-2xl mb-2"
       >
-        <b>Let's Build Something Together</b>
+        <b>Let&apos;s Build Something Together</b>
       </motion.h1>
       <motion.p
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
+        viewport={{ once: true, amount: 0.2 }}
         transition={{ delay: 0.4 }}
-        className="text-neutral-600 md:text-base text-sm"
+        className="text-neutral-500 md:text-base text-sm mb-8 md:mb-10"
       >
         Have an idea, internship opportunity, or just want to say hello? I'd
         love to hear from you.
@@ -94,8 +99,9 @@ function Contact() {
       <motion.div
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
+        viewport={{ once: true, amount: 0.2 }}
         transition={{ delay: 0.6 }}
-        className="grid md:grid-cols-2 gap-1 md:h-90 bg-neutral-100 border rounded-xl border-neutral-300 my-10  w-full h-fit md:w-full"
+        className="grid md:grid-cols-2 gap-1 md:h-90 bg-neutral-100 border rounded-2xl border-neutral-300 w-full h-fit md:w-full"
       >
         <div className="md:p-5 sm:mb-10 md:mb-0 flex flex-col gap-1 items-center justify-center w-full h-fit md:w-auto md:h-auto">
           <motion.div
@@ -123,6 +129,7 @@ function Contact() {
 
           <img
             src="cardboard.png"
+            loading="lazy"
             onMouseEnter={() => setHovered(true)}
             onMouseLeave={() => setHovered(false)}
             className="md:h-45 h-30 cursor-pointer"
@@ -148,7 +155,7 @@ function Contact() {
                 onChange={(e) =>
                   setFormData((prev) => ({ ...prev, name: e.target.value }))
                 }
-                className=" p-2 border rounded-xl border-neutral-300 w-full"
+                className="bg-white p-2 border rounded-xl border-neutral-300 w-full focus:outline-none focus:ring-2 focus:ring-[#17a9e5] transition-shadow"
               />
               <span>Email:</span>
               <input
@@ -160,7 +167,7 @@ function Contact() {
                 onChange={(e) =>
                   setFormData((prev) => ({ ...prev, email: e.target.value }))
                 }
-                className="p-2 border rounded-xl border-neutral-300 w-full"
+                className="bg-white p-2 border rounded-xl border-neutral-300 w-full focus:outline-none focus:ring-2 focus:ring-[#17a9e5] transition-shadow"
               />
               <span>Enter Your Message:</span>
               <textarea
@@ -171,12 +178,12 @@ function Contact() {
                 onChange={(e) =>
                   setFormData((prev) => ({ ...prev, message: e.target.value }))
                 }
-                className="border rounded-xl border-neutral-300 h-20 p-2 w-full"
+                className="bg-white border rounded-xl border-neutral-300 h-20 p-2 w-full focus:outline-none focus:ring-2 focus:ring-[#17a9e5] transition-shadow"
               />
 
               <button
                 type="submit"
-                className="bg-[#17a9e5] text-white rounded p-2 cursor-pointer"
+                className="bg-[#17a9e5] hover:bg-[#1abcfe] text-white font-medium rounded-xl p-2 cursor-pointer transition-colors"
                 onClick={handleOnClick}
               >
                 Submit
