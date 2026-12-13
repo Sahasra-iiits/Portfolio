@@ -10,7 +10,7 @@ function Laptop({ scrollYProgress, aboutTargetRef }) {
 
   useEffect(() => {
     const measure = () => {
-      const desktop = window.innerWidth >= 768;
+      const desktop = window.innerWidth >= 850;
       setIsDesktop(desktop);
       if (!desktop || !originRef.current || !aboutTargetRef?.current) return;
 

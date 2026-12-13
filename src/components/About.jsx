@@ -19,7 +19,7 @@ function About({ targetRef }) {
   ];
 
   return (
-    <div className="bg-neutral-800 p-2 lg:h-[85vh] h-[85vh] sm:h-[65vh] w-full flex md:flex-row flex-col items-center justify-center mb-15">
+    <div className="bg-neutral-800 px-2 py-12 md:py-16 min-h-[65vh] md:min-h-[75vh] lg:min-h-[85vh] w-full flex min-[850px]:flex-row flex-col items-center justify-center mb-15">
       <motion.div
         variants={parent}
         initial="hidden"
@@ -30,7 +30,7 @@ function About({ targetRef }) {
           ease: easeInOut,
           delayChildren: stagger(0.18, { from: "first", ease: "easeOut" }),
         }}
-        className="flex flex-col items-start md:w-3/5 w-full md:px-15 xl:px-35 px-5 text-neutral-100"
+        className="flex flex-col items-start min-[850px]:w-3/5 w-full px-5 md:px-15 min-[850px]:pl-12 min-[850px]:pr-4 lg:pl-20 lg:pr-8 xl:px-35 text-neutral-100"
       >
         <motion.span
           variants={child}
@@ -75,7 +75,7 @@ function About({ targetRef }) {
 
         <motion.div
           variants={child}
-          className="grid sm:grid-cols-3 grid-cols-1 gap-3 w-full"
+          className="grid grid-cols-1 sm:grid-cols-3 min-[850px]:grid-cols-2 lg:grid-cols-3 gap-3 w-full"
         >
           {quickFacts.map((fact) => (
             <div
@@ -99,7 +99,7 @@ function About({ targetRef }) {
         </motion.div>
       </motion.div>
 
-      <div className="w-2/5 lg:pr-20 pr-10 hidden md:flex items-center justify-center">
+      <div className="w-2/5 lg:pr-20 pr-10 hidden min-[850px]:flex items-center justify-center">
         <div ref={targetRef} className="w-full" />
       </div>
     </div>

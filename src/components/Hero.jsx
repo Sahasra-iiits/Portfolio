@@ -10,7 +10,7 @@ function Hero({ scrollYProgress, aboutTargetRef }) {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 1 }}
-      className="flex md:flex-row flex-col w-full min-h-[85vh] md:h-[85vh] pt-24 md:pt-0 md:gap-4 gap-15 items-center justify-center"
+      className="flex md:flex-row flex-col md:mb-0 mb-10 w-full min-h-[85vh] md:h-[85vh] pt-24 md:pt-0 md:gap-4 gap-15 items-center justify-center "
     >
       <motion.div className="flex flex-col items-start justify-center w-full md:w-1/2 xl:pl-50 lg:pl-25 md:pl-20 px-6 md:pr-0">
         <p className="lg:text-6xl md:text-5xl text-4xl text-left mb-4">
